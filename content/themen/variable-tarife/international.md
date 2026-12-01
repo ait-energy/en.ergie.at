@@ -1,7 +1,7 @@
 ---
 title: "Internationale Beispiele variabler Netzentgelte"
 linkTitle: "Internationale Beispiele"
-summary: "Variable Netztarife in Spanien, Frankreich, Norwegen, Deutschland und der Schweiz, Einspeiseentgelte und ein Vergleich."
+summary: "Wie andere europäische Länder ihre Netzentgelte variabel gestalten – mit Fokus auf Haushalte."
 topics: []
 authors: [afischer]
 showSummary: true
