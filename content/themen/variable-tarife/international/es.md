@@ -62,7 +62,7 @@ Der PVPC (Precio Voluntario para el Pequeño Consumidor) ist ein optionaler staa
 
 [^ide_tarif_2_0_td]: [Access tariff 2.0 TD<br>(i-de.es)](https://www.i-de.es/electric-distribution/access-tariff-2-0-td)
 [^voltiva_potencia]: [Penalización por exceso de potencia eléctrica<br>(voltiva.energy)](https://voltiva.energy/penalizacion-por-exceso-de-potencia-electrica-que-es-y-cuando-se-da/)
-[^cnmc_factura]: [La nueva factura de la luz<br>(cnmc.es)](https://cnmc.es/file/304523/download)
+[^cnmc_factura]: [La nueva factura de la luz: 8 preguntas frecuentes<br>(cnmc.es)](https://cnmc.es/file/304523/download)
 [^cnmc_circular_3_2020]: [Circular 3/2020 de la CNMC (Peajes de transporte y distribución de electricidad)<br>(boe.es)](https://www.boe.es/buscar/act.php?id=BOE-A-2020-1066)
 [^eleia_tarifas_2026]: [Tarifas de luz para empresas en España 2026<br>(eleiaenergia.com)](https://eleiaenergia.com/tarifas-luz-empresas-espana-2026/)
 [^comparadorluz_pvpc]: [Tarifa PVPC<br>(comparadorluz.com)](https://comparadorluz.com/tarifas/pvpc)
