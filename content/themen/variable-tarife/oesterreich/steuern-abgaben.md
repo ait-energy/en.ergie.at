@@ -1,7 +1,7 @@
 ---
 title: "Steuern & Abgaben"
 topics: []
-authors: [afischer]
+authors: [afischer, cmonsberger]
 showSummary: true
 weight: 3
 series: ["Variable Tarife – Österreich"]

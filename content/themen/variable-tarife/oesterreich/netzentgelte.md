@@ -1,7 +1,7 @@
 ---
 title: "Netzentgelte (Verbrauch & Einspeisung)"
 topics: []
-authors: [afischer]
+authors: [afischer, cmonsberger]
 showSummary: true
 weight: 2
 series: ["Variable Tarife – Österreich"]

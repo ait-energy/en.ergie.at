@@ -1,7 +1,7 @@
 ---
 title: "Variable Tarife"
 topics: []
-authors: [afischer]
+authors: [afischer, cmonsberger, bfina]
 showSummary: true
 showTableOfContents: false
 ---

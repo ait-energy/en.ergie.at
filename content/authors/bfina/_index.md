@@ -1,0 +1,7 @@
+---
+title: "Bernadette Fina"
+---
+
+Nach dem ausgezeichneten Abschluss des Masterstudiums der Energie- und Automatisierungstechnik an der TU Wien kam Bernadette Fina als Doktorandin im Oktober 2017 ans AIT. Nach einem Auslandsaufenthalt an der UNSW in Sydney schloss sie das Doktorat Elektrotechnik im Juli 2020 mit ausgezeichnetem Erfolg ab. In ihrer Doktorarbeit beschäftigte sie sich mit der Wirtschaftlichkeitsbewertung und Optimierung von Energiegemeinschaften, innerhalb einzelner Gebäude und über Gebäudegrenzen hinaus. Seither ist Bernadette Fina als Scientist am AIT tätig und beschäftigt sich mit Simulation und Optimierung von Energiegemeinschaften, Wirtschaftlichkeitsbewertungen, Abrechnungs-, Kostenteilungs- und Umverteilungsmechanismen, Entwicklung von Geschäftsmodellen, dem rechtlichen Rahmen für Energiegemeinschaften in Österreich und darüber hinaus. Weiters ist hervorzuheben, dass sie selbst die erste Bürgerenergiegemeinschaft in Österreich umgesetzt hat. In ihrer bisherigen Laufbahn hebt sich Bernadette Fina durch außerordentliche Publikationstätigkeiten in wissenschaftlichen, international renommierten Fachzeitschriften hervor und wurde dafür bereits vielfach ausgezeichnet, unter anderem mit dem Wissenschaftspreis des Landes Niederösterreich, dem MIA Award in der Kategorie ‚Next Generation’ und dem ÖGUT Umweltpreis.
+
+Bernadette hat an den folgenden Inhalten mitgearbeitet:

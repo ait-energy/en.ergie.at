@@ -1,7 +1,7 @@
 ---
 title: "Status quo Österreich"
 topics: []
-authors: [afischer]
+authors: [afischer, cmonsberger]
 showSummary: true
 showTableOfContents: false
 ---
