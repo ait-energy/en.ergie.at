@@ -1,5 +1,7 @@
 ---
-title: "Status quo Österreich"
+title: "Ausgangslage Österreich: Energiepreise, Netzentgelte und Abgaben"
+linkTitle: "Ausgangslage Österreich"
+summary: "Welche variablen Elemente es heute schon gibt – von dynamischen Energiepreisen bis zu SNAP/WiNAP und Energiegemeinschaften."
 topics: []
 authors: [afischer, cmonsberger]
 showSummary: true

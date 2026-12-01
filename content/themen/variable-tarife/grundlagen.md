@@ -1,9 +1,10 @@
 ---
-title: "Begriffs- und Systemrahmen"
+title: "Grundlagen: Begriffe und Strompreisbestandteile"
 topics: []
 authors: [afischer]
 showSummary: true
-summary: "Begriffe, Bestandteile des Strompreises und Gestaltungsdimensionen von Tarif- und Entgeltkomponenten."
+linkTitle: "Grundlagen"
+summary: "Was „variabel“ und „dynamisch“ bedeutet, woraus sich der Strompreis zusammensetzt und welche Gestaltungsoptionen Tarife haben."
 ---
 
 <!-- more -->
