@@ -1,0 +1,32 @@
+{{/* Override of themes/blowfish/layouts/partials/breadcrumbs.html.
+
+  The theme builds the trail from .Parent, which only knows Hugo sections (_index.md). Pages under
+  content/themen/ are plain pages (themen.md, <thema>.md, <thema>/<sub>.md), so the theme trail was empty.
+  This version walks the page's logical path instead and links every ancestor page that exists,
+  e.g. Themen / Variable Tarife / Internationale Beispiele / Schweiz. The current page is the last, unlinked item.
+*/}}
+{{ $segments := split (strings.Trim .Path "/") "/" }}
+{{ $ancestors := slice }}
+{{ $acc := "" }}
+{{ range first (sub (len $segments) 1) $segments }}
+  {{ $acc = printf "%s/%s" $acc . }}
+  {{ with site.GetPage $acc }}
+    {{ if not .IsHome }}
+      {{ $ancestors = $ancestors | append . }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ with $ancestors }}
+  <nav aria-label="Breadcrumb">
+    <ol class="text-sm text-neutral-500 dark:text-neutral-400 print:hidden">
+      {{ range . }}
+        <li class="inline">
+          <a class="hover:underline decoration-neutral-300 dark:underline-neutral-600" href="{{ .RelPermalink }}"
+            >{{ .LinkTitle }}</a
+          ><span class="px-1 text-primary-500">/</span>
+        </li>
+      {{ end }}
+      <li class="inline font-semibold text-neutral-700 dark:text-neutral-300" aria-current="page">{{ $.LinkTitle }}</li>
+    </ol>
+  </nav>
+{{ end }}
