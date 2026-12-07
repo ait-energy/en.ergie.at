@@ -1,0 +1,17 @@
+{{- /* layouts/shortcodes/original-url.html
+  Link to this page's translation in another language (default: German), for the
+  "machine translation of the German original" note on English pages.
+  Renders the <a> tag itself: a Markdown link to "/themen/..." would be rewritten by the
+  theme's render-link hook (GetPage in the current language) back to the English page.
+  Usage: {{< original-url text="German original" >}}   optional: lang="de"
+*/ -}}
+{{- $lang := .Get "lang" | default "de" -}}
+{{- $text := .Get "text" | default "German original" -}}
+{{- $found := false -}}
+{{- range .Page.AllTranslations -}}
+  {{- if eq .Language.Lang $lang -}}
+    <a href="{{ .RelPermalink }}" hreflang="{{ $lang }}">{{ $text }}</a>
+    {{- $found = true -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $found -}}{{- errorf "original-url: %s has no %q translation" .Page.File.Path $lang -}}{{- end -}}

@@ -58,6 +58,13 @@
   pageRef = "themen"
   weight = 21
 
+[[main]]
+  name = "Variable Tariffs"
+  identifier = "themen-variable-tarife"
+  parent = "Topics"
+  pageRef = "themen/variable-tarife"
+  weight = 23
+
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ #
 # >> main >> LITERATUR                                                         #
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ #
