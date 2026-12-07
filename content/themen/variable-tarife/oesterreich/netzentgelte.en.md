@@ -28,9 +28,9 @@ shown in their original language. In case of doubt, the German version applies.
 
 The ElWG also introduces a two-tier ordinance model:
 
-- **SNE framework ordinance (SNE-GV):** multi-year framework ordinance with requirements on the charging structure, charging bases, tariff periods and criteria for system-serving operation, without setting specific charge levels. Following the consultation on the draft of 30 June 2026[^econtrol_sne_gv_entwurf], the SNE-G-V was promulgated on 12 October 2026 (Federal Law Gazette BGBl. II No. 299/2026[^sne_g_v_2026]). It applies from 1 January 2027 (§ 32 (1) SNE-G-V).
+- **SNE framework ordinance (Systemnutzungsentgelte-Grundsatzverordnung, SNE-GV):** multi-year framework ordinance with requirements on the charging structure, charging bases, tariff periods and criteria for system-serving operation, without setting specific charge levels. Following the consultation on the draft of 30 June 2026[^econtrol_sne_gv_entwurf], the SNE-G-V was promulgated on 12 October 2026 (Federal Law Gazette BGBl. II No. 299/2026[^sne_g_v_2026]). It applies from 1 January 2027 (§ 32 (1) SNE-G-V).
 
-- **SNE tariff ordinance (SNE-TV):** annual specification of the actual charge levels based on the established cost base and volume framework. This includes, for example, the power and energy charges per grid area and grid level as well as the percentage discounts for shared energy use in the vicinity (Nahebereich).
+- **SNE tariff ordinance (Systemnutzungsentgelte-Tarifverordnung, SNE-TV):** annual specification of the actual charge levels based on the established cost base and volume framework. This includes, for example, the power and energy charges per grid area and grid level as well as the percentage discounts for shared energy use in the vicinity (Nahebereich).
 
 The focus set out in the law is on time-differentiated tariffs, system-serving incentives and a stronger weighting of power-related charge components compared with purely energy-related approaches (§ 128 (3) ElWG).
 
