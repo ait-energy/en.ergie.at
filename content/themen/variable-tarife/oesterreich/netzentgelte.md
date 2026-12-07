@@ -24,9 +24,9 @@ Inhaltlicher Stand: November 2026.
 
 Das ElWG führt zudem ein zweistufiges Verordnungsmodell ein:
 
-- <mark>SNE-Grundsatzverordnung (SNE-GV):</mark> Mehrjährige Grundsatzverordnung mit Vorgaben zu Entgeltstruktur, Bemessungsgrundlagen, Tarifzeiten und Kriterien für systemdienlichen Betrieb ohne Festlegung konkreter Entgelthöhen. Nach Begutachtung des Entwurfs vom 30.06.2026[^econtrol_sne_gv_entwurf] wurde die SNE-G-V am 12. Oktober 2026 kundgemacht (BGBl. II Nr. 299/2026[^sne_g_v_2026]). Sie ist ab 1. Jänner 2027 anzuwenden (§ 32 Abs. 1 SNE-G-V).
+- **SNE-Grundsatzverordnung (SNE-GV):** Mehrjährige Grundsatzverordnung mit Vorgaben zu Entgeltstruktur, Bemessungsgrundlagen, Tarifzeiten und Kriterien für systemdienlichen Betrieb ohne Festlegung konkreter Entgelthöhen. Nach Begutachtung des Entwurfs vom 30.06.2026[^econtrol_sne_gv_entwurf] wurde die SNE-G-V am 12. Oktober 2026 kundgemacht (BGBl. II Nr. 299/2026[^sne_g_v_2026]). Sie ist ab 1. Jänner 2027 anzuwenden (§ 32 Abs. 1 SNE-G-V).
 
-- <mark>SNE-Tarifverordnung (SNE-TV):</mark> Jährliche Konkretisierung der konkreten Entgelthöhen auf Basis der festgestellten Kostenbasis und des Mengengerüsts. Dazu zählen etwa die Leistungs- und Arbeitspreise je Netzbereich und Netzebene sowie die prozentuellen Abschläge für gemeinsame Energienutzung im Nahebereich.
+- **SNE-Tarifverordnung (SNE-TV):** Jährliche Konkretisierung der konkreten Entgelthöhen auf Basis der festgestellten Kostenbasis und des Mengengerüsts. Dazu zählen etwa die Leistungs- und Arbeitspreise je Netzbereich und Netzebene sowie die prozentuellen Abschläge für gemeinsame Energienutzung im Nahebereich.
 
 Der gesetzlich angelegte Fokus liegt auf zeitlich differenzierten Tarifen, systemdienlichen Anreizen und einer verstärkten Gewichtung leistungsbezogener Entgeltkomponenten gegenüber rein arbeitsbezogenen Ansätzen (§ 128 Abs. 3 ElWG).
 
@@ -54,11 +54,11 @@ Das Netznutzungsentgelt besteht nach der SNE-G-V aus einem Leistungspreis (LP) u
 
 ## Zeitvariable Netznutzungsentgelte (§ 128 Abs. 3 und 4 ElWG) {#zeitvariable-nne}
 
-Das ElWG schafft erstmals eine explizite gesetzliche Grundlage für zeitvariable Netznutzungsentgelte. Es definiert, dass Regelungen zur näheren Ausgestaltung von zeitvariablen Netznutzungsentgelten die Anreize für einen systemdienlichen Betrieb setzen festzulegen sind (§128 (3) ElWG). Netzbenutzende haben das Recht, auf Verlangen zwischen einem zeitvariablen und einem nicht-zeitvariablen Tarif zu wählen (§ 128 Abs. 4 ElWG). Erste Schritte wurden dafür mit dem Sommerniederarbeitspreis in der SNE-V-Novelle 2026[^sne_v_novelle_2026] umgesetzt, der seit 2026 angewendet wird. Die SNE-G-V führt den SNAP ab 2027 fort und ergänzt ihn um einen Winterniederarbeitspreis (WiNAP). Beide sind als eigene Arbeitspreise in Cent/kWh je Netzbereich für Netzebene 7 in der Tarifverordnung festzulegen (§ 7 Abs. 2 bis 4 SNE-G-V):.
+Das ElWG schafft erstmals eine explizite gesetzliche Grundlage für zeitvariable Netznutzungsentgelte. Es definiert, dass Regelungen zur näheren Ausgestaltung von zeitvariablen Netznutzungsentgelten die Anreize für einen systemdienlichen Betrieb setzen festzulegen sind (§128 (3) ElWG). Netzbenutzende haben das Recht, auf Verlangen zwischen einem zeitvariablen und einem nicht-zeitvariablen Tarif zu wählen (§ 128 Abs. 4 ElWG). Erste Schritte wurden dafür mit dem Sommerniederarbeitspreis in der SNE-V-Novelle 2026[^sne_v_novelle_2026] umgesetzt, der seit 2026 angewendet wird. Die SNE-G-V führt den SNAP ab 2027 fort und ergänzt ihn um einen Winterniederarbeitspreis (WiNAP). Beide sind als eigene Arbeitspreise in Cent/kWh je Netzbereich für Netzebene 7 in der Tarifverordnung festzulegen (§ 7 Abs. 2 bis 4 SNE-G-V):
 
-- <mark>Sommertarif (SNAP):</mark> 1. April bis 30. September, täglich von 10:00 bis 16:00 Uhr (§ 7 Abs. 3). Nach der SNE-V-Novelle 2026 beträgt er 80 % des Basiswerts, ab 2027 ergibt sich die Höhe aus der Tarifverordnung.
+- **Sommertarif (SNAP):** 1. April bis 30. September, täglich von 10:00 bis 16:00 Uhr (§ 7 Abs. 3). Nach der SNE-V-Novelle 2026 beträgt er 80 % des Basiswerts, ab 2027 ergibt sich die Höhe aus der Tarifverordnung.
 
-<mark>Winterniederarbeitspreis (WiNAP):</mark> 1. Oktober bis 31. März des Folgejahres jeweils von 23:00 bis 05:00 Uhr (§ 7 Abs. 4). Der WiNAP ist erstmals ab 1. Oktober 2027 anzuwenden (§ 32 Abs. 4).
+- **Winterniederarbeitspreis (WiNAP):** 1. Oktober bis 31. März des Folgejahres jeweils von 23:00 bis 05:00 Uhr (§ 7 Abs. 4). Der WiNAP ist erstmals ab 1. Oktober 2027 anzuwenden (§ 32 Abs. 4).
 
 Gegenüber dem Begutachtungsentwurf hat sich hier eine im Kontext Energiegemeinschaften wesentliche Änderung ergeben: Der Entwurf hatte die gemeinsame Energienutzung im Nahebereich noch von SNAP und WiNAP ausgenommen (§ 7 Abs. 5 des Entwurfs). Die beschlossene Fassung enthält diese Ausnahme nicht mehr. Sind für einen Anschluss mehrere Arbeits- oder Leistungspreise gleichzeitig anwendbar, ist stattdessen der jeweils günstigere heranzuziehen (§ 5 Abs. 5 SNE-G-V).
 
@@ -68,9 +68,9 @@ Ein Wahlrecht zwischen zeitvariablem und nicht-zeitvariablem Tarif nach § 128 A
 
 Für die besonders relevante gemeinsame Energienutzung ([Energiegemeinschaften]({{< ref "wissen/energiegemeinschaften/index.md" >}}), Peer-to-Peer-Handel etc.) gilt eine reduzierte Bemessung des Netznutzungsentgelts für jenen Verbrauch, der durch zugeordnete Einspeisung im Nahebereich abgedeckt wird. Beim Arbeitspreis sieht die SNE-G-V dafür prozentuelle Abschläge vor, die abhängig von der genutzten Infrastruktur (§ 70 Abs. 6 Z 1 bis 4 ElWG) einheitlich für alle Netzbereiche in der Tarifverordnung festgelegt werden (§ 9 Abs. 3 SNE-G-V). Bis Ende 2026 gelten die nach der SNE-V 2018 Novelle 2026 gestaffelten Abschläge:
 
-- <mark>Lokalbereich:</mark> 57 % Reduktion auf [Netzebenen]({{< ref "wissen/stromnetz/index.md" >}}) 6 und 7 (bisherige Praxis SNE-V)
+- **Lokalbereich:** 57 % Reduktion auf [Netzebenen]({{< ref "wissen/stromnetz/index.md" >}}) 6 und 7 (bisherige Praxis SNE-V)
 
-- <mark>Regionalbereich:</mark> 28 % auf Netzebenen 6 und 7 / 64 % auf Netzebenen 4 und 5 (bisherige Praxis SNE-V)
+- **Regionalbereich:** 28 % auf Netzebenen 6 und 7 / 64 % auf Netzebenen 4 und 5 (bisherige Praxis SNE-V)
 
 Beim Leistungspreis wird nach geltender Fassung der SNE-GV (Stand Nov. 2026) nur bei gemeinsamer Energienutzung über gemeinschaftliche Leitungsanlagen (§ 70 Abs. 6 Z 1 und 2 ElWG) die in der jeweiligen Viertelstunde zugeordnete Leistung vom Viertelstundenleistungswert in Entnahmerichtung abgezogen (§ 9 Abs. 2 SNE-G-V). Für Lokal- und Regionalbereich ist der gemessene Rohwert maßgeblich. Ein Begutachtungsentwurf der E-Control (V SNE 02/26[^econtrol_v_sne_02_26]) sieht vor, die Saldierung auf alle Formen der gemeinsamen Energienutzung im Nahebereich (§ 70 Abs. 6 Z 1 bis 4 ElWG) auszuweiten. Mit dem Leistungspreis auf Netzebene 7 (Abschnitt „[Leistungspreis im Netznutzungsentgelt](#leistungspreis)“) wird die Saldierung erstmals auch für Haushalte relevant.
 

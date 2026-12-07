@@ -77,15 +77,15 @@ Ergänzend zu den dargestellten Informationen aus 2025, stellt [Tabelle 9](#tab-
 | Stadtwerke Böblingen Netz[^sw_boeblingen_2026] | nur Q1 & Q4 (Winter) | 17:00 – 22:00 | 0:00 – 6:00 | 5,64 | 7,27 | 1,41 |
 | Elektrizitätswerke Bad Hindelang[^ew_hindelang_2026] | Q1–Q4 (ganzjährig) | 17-20 | 23-5 | 9,83 | 14,75 | 3,69 |
 
-<mark>Legende:</mark> ST = Standardtarif · HT = Hochtarif · NT = Niedertarif · Modul 3 = zeitvariabler Netztarif nach §14a EnWG
+**Legende:** ST = Standardtarif · HT = Hochtarif · NT = Niedertarif · Modul 3 = zeitvariabler Netztarif nach §14a EnWG
 
 ## AgNes Diskussionsvorschlag {#agnes}
 
 Im Verfahren „Allgemeine Netzentgeltsystematik Strom" (AgNes) überarbeitet die deutsche Bundesnetzagentur die Netzentgeltsystematik, nachdem ein EuGH-Urteil vom 2. September 2021 eine unabhängigere Entgeltregulierung verlangte und StromNEV sowie ARegV Ende 2028 auslaufen. Die Rahmenfestlegung soll Ende 2026 abgeschlossen werden, die Anwendung erfolgt ab 1.1.2029. Da der Prozess aktuell noch nicht abgeschlossen ist, beziehen sich die folgenden Informationen auf den veröffentlichten Zwischenstand aus dem Mai 2026[^bnetza_agnes_mai_2026], welcher als fortgeschrittener Diskussionsstand, jedoch nicht als final, interpretiert werden kann. Ein wesentliches Kernelement ist die Trennung in zwei komplementäre, potenziell parallel erhobene Komponenten:
 
-- <mark>Netzentgelte mit Finanzierungsfunktion:</mark> Sollen stabile und planbare Kostendeckung sicherstellen und dabei möglichst geringe Fehlanreize setzen. Ihr Design variiert nach Kundengruppe und unterscheidet sich im vorgeschlagenen Fall für Haushalte & Prosumer, Verbraucher:innen ab Mittelspannung, Einspeisende, Speicher, Elektrolyseure & evtl. stromintensive Industrie.
+- **Netzentgelte mit Finanzierungsfunktion:** Sollen stabile und planbare Kostendeckung sicherstellen und dabei möglichst geringe Fehlanreize setzen. Ihr Design variiert nach Kundengruppe und unterscheidet sich im vorgeschlagenen Fall für Haushalte & Prosumer, Verbraucher:innen ab Mittelspannung, Einspeisende, Speicher, Elektrolyseure & evtl. stromintensive Industrie.
 
-- <mark>Netzentgelte mit Anreizfunktion:</mark> Sollen gezielt netzdienliches Verhalten fördern und nicht primär der Generierung von Einnahmen dienen. Ihre genaue Ausgestaltung steht aktuell noch nicht fest; zeitlich, sowie örtlich variable Ausgestaltungen wurden aber im Prozess vorgeschlagen und das Konzept soll 2027 detailliert werden. Sie sind frühestens ab 2029 und zunächst auf höheren Netzebenen geplant.
+- **Netzentgelte mit Anreizfunktion:** Sollen gezielt netzdienliches Verhalten fördern und nicht primär der Generierung von Einnahmen dienen. Ihre genaue Ausgestaltung steht aktuell noch nicht fest; zeitlich, sowie örtlich variable Ausgestaltungen wurden aber im Prozess vorgeschlagen und das Konzept soll 2027 detailliert werden. Sie sind frühestens ab 2029 und zunächst auf höheren Netzebenen geplant.
 
 ### Örtliche Differenzierung {#oertliche-differenzierung}
 

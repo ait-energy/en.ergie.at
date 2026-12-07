@@ -18,7 +18,7 @@ fehlende Details kannst Du direkt per [GitHub Issue melden](https://github.com/a
 Inhaltlicher Stand: November 2026.
 {{< /alert >}}
 
-## Spanischer Netztarif bis 15 KW (Tarif 2.0 TD) {#tarif-2-0-td}
+## Spanischer Netztarif bis 15 kW (Tarif 2.0 TD) {#tarif-2-0-td}
 
 Die tarifa de acceso 2.0 TD ist der regulierte spanische Netzentgelt-Tarif (peaje de acceso) für Niederspannungsanschlüsse mit einer vertraglich vereinbarten Leistung bis 15 kW und legt ausschließlich das Entgelt für die Netznutzung fest. Er entstand am 1. Juni 2021 durch Zusammenlegung der bis dahin bestehenden Zugangstarife zu einer einheitlichen Struktur und gilt unabhängig vom gewählten Energiepreismodell.[^ide_tarif_2_0_td]
 

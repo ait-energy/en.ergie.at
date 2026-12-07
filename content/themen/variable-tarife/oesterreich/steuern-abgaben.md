@@ -19,15 +19,15 @@ fehlende Details kannst Du direkt per [GitHub Issue melden](https://github.com/a
 Inhaltlicher Stand: November 2026.
 {{< /alert >}}
 
-- <mark>Elektrizitätsabgabe:</mark> Bundesweite Abgabe auf den Stromverbrauch (ct/kWh)
+- **Elektrizitätsabgabe:** Bundesweite Abgabe auf den Stromverbrauch (ct/kWh)
 
-- <mark>Gebrauchsabgabe:</mark> Kommunale Abgabe für die Nutzung öffentlichen Grunds; Höhe je nach Gemeinde unterschiedlich und darf abgeführt werden, wenn Landes-Gebrauchsabgabegesetze dies vorsehen
+- **Gebrauchsabgabe:** Kommunale Abgabe für die Nutzung öffentlichen Grunds; Höhe je nach Gemeinde unterschiedlich und darf abgeführt werden, wenn Landes-Gebrauchsabgabegesetze dies vorsehen
 
-- <mark>Umsatzsteuer (MwSt.):</mark> Gilt auf die Summe aus Energiepreis, Netzentgelt und Elektrizitätsabgabe
+- **Umsatzsteuer (MwSt.):** Gilt auf die Summe aus Energiepreis, Netzentgelt und Elektrizitätsabgabe
 
-- <mark>Erneuerbaren-Förderbeitrag:</mark> Prozentualer Aufschlag auf das Netznutzungs- und Netzverlustentgelt (EAG)
+- **Erneuerbaren-Förderbeitrag:** Prozentualer Aufschlag auf das Netznutzungs- und Netzverlustentgelt (EAG)
 
-- <mark>Erneuerbaren-Förderpauschale:</mark> Fixer, zählerbezogener Jahresbetrag; wurde 2022/23 zeitweise auf null gesetzt (EAG)
+- **Erneuerbaren-Förderpauschale:** Fixer, zählerbezogener Jahresbetrag; wurde 2022/23 zeitweise auf null gesetzt (EAG)
 
 Wie in [Abbildung 1]({{< ref "themen/variable-tarife/grundlagen.md#abb-1" >}}) ersichtlich, ist dabei die Umsatzsteuer mit Abstand die größte Komponente.
 
