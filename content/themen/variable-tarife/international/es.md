@@ -22,7 +22,7 @@ Inhaltlicher Stand: November 2026.
 
 Die tarifa de acceso 2.0 TD ist der regulierte spanische Netzentgelt-Tarif (peaje de acceso) für Niederspannungsanschlüsse mit einer vertraglich vereinbarten Leistung bis 15 kW und legt ausschließlich das Entgelt für die Netznutzung fest. Er entstand am 1. Juni 2021 durch Zusammenlegung der bis dahin bestehenden Zugangstarife zu einer einheitlichen Struktur und gilt unabhängig vom gewählten Energiepreismodell.[^ide_tarif_2_0_td]
 
-Die 2.0 TD gliedert sich in zwei unterschiedliche Komponenten, einen Arbeitspreis und Leistungsanteil, für den jeweils unterschiedliche Zeitfenster definiert sind. Der Arbeitspreis Netzentgeltanteil gliedert sich in drei ganzjährig fixe Verbrauchszeitzonen Valle (Valley), Llano (Off-Peak) und Punta (Peak), welche in [Abbildung 11](#abb-11) dargestellt sind.
+Die 2.0 TD gliedert sich in zwei unterschiedliche Komponenten, einen Arbeitspreis und Leistungsanteil, für den jeweils unterschiedliche Zeitfenster definiert sind. Der Arbeitspreis Netzentgeltanteil gliedert sich in drei ganzjährig fixe Verbrauchszeitzonen Valle (Valley), Llano (Shoulder) und Punta (Peak), welche in [Abbildung 11](#abb-11) dargestellt sind.
 
 ![Abbildung 11 Überblick über Tariffenster der 2.0 TD Tarifs für die Arbeitspreiskomponente](/images/variable-tarife/international/abb-11.png)
 
@@ -34,7 +34,7 @@ Zudem gibt es zwei Leistungspreis Zeitzonen (Punta-Llano und Valle), welche in [
 
 | Leistungszeitzone | Zeitraum |
 |:---|:---|
-| Punta-Llano (Peak & Off-Peak)<br>-\> höhere Leistungspreise | Werktags 08:00–24:00 Uhr |
+| Punta-Llano (Peak & Shoulder)<br>-\> höhere Leistungspreise | Werktags 08:00–24:00 Uhr |
 | Valle (Valley)<br>-\> niedrigere Leistungspreise | Werktags 00:00–08:00 Uhr sowie Wochenenden und Feiertage |
 
 Das staatlich regulierte Gesamtstrompreismodell PVPC (siehe „[PVPC](#pvpc)“) übernimmt die 2.0 TD unverändert als ihre Netzentgeltkomponente und kombiniert sie additiv mit dem dynamischen Energiepreis sowie den Systemumlagen (cargos).

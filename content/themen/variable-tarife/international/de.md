@@ -23,7 +23,7 @@ Inhaltlicher Stand: November 2026.
 
 Die Integration steuerbarer Verbrauchseinrichtungen (SteuVE) ist in Deutschland durch § 14a EnWG rechtlich verankert[^enwg_14a] und wurde durch die Festlegung BK6-22-300 der Bundesnetzagentur vom 27. November 2023 konkretisiert, welche seit dem 1. Januar 2024 gilt.[^bnetza_steuve] Als SteuVE gelten insbesondere Wärmepumpen einschließlich Zusatz- oder Notheizung, nicht öffentlich zugängliche Ladepunkte für Elektrofahrzeuge, Anlagen zur Raumkühlung sowie, hinsichtlich des Netzbezugs, Batteriespeicher, sofern ihre Anschlussleistung 4,2 kW übersteigt und sie im Niederspannungsnetz angeschlossen sind.
 
-Die Regelung folgt einer regulatorischen Tauschlogik: Netzbetreiber dürfen den Netzanschluss solcher Anlagen nicht mehr unter Verweis auf eine mögliche lokale Überlastung verzögern oder ablehnen. Im Gegenzug dürfen sie bei einer konkret drohenden Netzüberlastung den Strombezug der betroffenen Anlagen vorübergehend „dimmen“. Eine Mindestleistung von 4,2 kW bleibt dabei stets gewährleistet, sodass etwa Wärmepumpen weiterbetrieben und Elektrofahrzeuge weitergeladen werden können, während der reguläre Haushaltsverbrauch von der Steuerung vollständig unberührt bleibt.[^bnetza_steuve] Als Ausgleich für die Duldung dieser Steuerung erhalten die Betreiber:innen der SteuVE ein reduziertes Netzentgelt, für dessen Ausgestaltung drei Module zur Wahl stehen, wobei sich Modul 1 und Modul 2 entschieden werden muss und Modul 3, das zeitvariable Netzentgelt, eine optionale Ergänzung zu Modul 1 darstellt.
+Die Regelung folgt einer regulatorischen Tauschlogik: Netzbetreiber dürfen den Netzanschluss solcher Anlagen nicht mehr unter Verweis auf eine mögliche lokale Überlastung verzögern oder ablehnen. Im Gegenzug dürfen sie bei einer konkret drohenden Netzüberlastung den Strombezug der betroffenen Anlagen vorübergehend „dimmen“. Eine Mindestleistung von 4,2 kW bleibt dabei stets gewährleistet, sodass etwa Wärmepumpen weiterbetrieben und Elektrofahrzeuge weitergeladen werden können, während der reguläre Haushaltsverbrauch von der Steuerung vollständig unberührt bleibt.[^bnetza_steuve] Als Ausgleich für die Duldung dieser Steuerung erhalten die Betreiber:innen der SteuVE ein reduziertes Netzentgelt, für dessen Ausgestaltung drei Module zur Wahl stehen, wobei zwischen Modul 1 und Modul 2 entschieden werden muss und Modul 3, das zeitvariable Netzentgelt, eine optionale Ergänzung zu Modul 1 darstellt.
 
 <span id="tab-8"></span>*Tabelle 8 Übersicht der drei Wahlmodule zur Netzentgeltreduzierung nach § 14a EnWG*
 
@@ -45,21 +45,21 @@ Für die Tarifgestaltung der VNB gelten gewisse Vorgaben, die bdew[^bdew_modul3]
 
 - Standardtarif (ST): SLP Arbeitspreis für die Niederspannung
 
-- Nebenbedingung: Ein Verbraucher mit H0-Profil für einen Haushaltskunden wäre bei einer Wahlmöglichkeit mit seinem zu zahlenden Netzentgelt indifferent bzw. nicht un terschiedlich hoch bezüglich der Wahl von Modul 3, wenn keine Arbeitsmenge ver schoben wird.
+- Nebenbedingung: Ein Verbraucher mit H0-Profil für einen Haushaltskunden wäre bei einer Wahlmöglichkeit mit seinem zu zahlenden Netzentgelt indifferent bzw. nicht unterschiedlich hoch bezüglich der Wahl von Modul 3, wenn keine Arbeitsmenge verschoben wird.
 
 ### Ausgestaltung durch die Verteilnetzbetreiber {#ausgestaltung-vnb}
 
 Wie Verteilnetzbetreiber diesen Rahmen in der Praxis ausgestalten, wurde in einer Analyse von der Forschungsstelle für Energiewirtschaft e.V. (FfE) untersucht[^ffe_14a]. [Abbildung 14](#abb-14) visualisiert dabei die gewählten Zeitfenster von ausgewählten VNBs, die ein breites Spektrum an Netzgebieten, sowie städtische und ländliche Netzgebiete abdecken.
 
-![Abbildung 14 Übersicht über VNB gewählte Zeiträume für Tariffenster nach §14 EnWG Modul 3 aus dem Jahr 2025](/images/variable-tarife/international/abb-14.png)
+![Abbildung 14 Übersicht über VNB gewählte Zeiträume für Tariffenster nach § 14a EnWG Modul 3 aus dem Jahr 2025](/images/variable-tarife/international/abb-14.png)
 
-<span id="abb-14"></span>*Abbildung 14 Übersicht über VNB gewählte Zeiträume für Tariffenster nach §14 EnWG Modul 3 aus dem Jahr 2025[^ffe_14a]*
+<span id="abb-14"></span>*Abbildung 14 Übersicht über VNB gewählte Zeiträume für Tariffenster nach § 14a EnWG Modul 3 aus dem Jahr 2025[^ffe_14a]*
 
 Zudem sind in [Abbildung 15](#abb-15) die Preislevels der untersuchten VNBs dargestellt.
 
-![Abbildung 15 Übersicht über Preislevels der Tariffenster der VNB im Rahmen von §14 EnWG Modul](/images/variable-tarife/international/abb-15.png)
+![Abbildung 15 Übersicht über Preislevels der Tariffenster der VNB im Rahmen von § 14a EnWG Modul 3](/images/variable-tarife/international/abb-15.png)
 
-<span id="abb-15"></span>*Abbildung 15 Übersicht über Preislevels der Tariffenster der VNB im Rahmen von §14 EnWG Modul[^ffe_14a_tarifstufen]*
+<span id="abb-15"></span>*Abbildung 15 Übersicht über Preislevels der Tariffenster der VNB im Rahmen von § 14a EnWG Modul 3[^ffe_14a_tarifstufen]*
 
 Die FfE-Analyse der Modul-3-Tarife von 12 VNB zeigt im Mittel einen Standardtarif von 7,83 ct/kWh, einen Hochtarif von 11,82 ct/kWh und einen Niedertarif von 2,19 ct/kWh, wobei die Preisspreizungen zwischen den VNB erheblich variieren (am größten bei MitNetz mit +7,52/-6,69 ct/kWh, am günstigsten der Niedertarif bei EWE Netz mit 0,49 ct/kWh) und keinem erkennbaren Muster nach Netzgebietstyp oder Region folgen. Zeitlich liegt das Hochtarif-Fenster bei den meisten VNB abends (überwiegend zwischen 17 und 21 Uhr) und das Niedertarif-Fenster nachts. Einzelne VNB legen zusätzlich ein Niedertarif-Fenster über Mittag, um den PV-Eigenverbrauch zu incentivieren. Bei Preisspreizungen über 10 ct/kWh (6 der 12 VNB) lässt sich laut FfE etwa durch verschobenes Laden eines E-Autos (60 kWh) eine Ersparnis von rund 6 € gegenüber dem Standardtarif erzielen. Voraussetzung ist stets ein intelligentes Messsystem. Die FfE verweist zudem auf mögliches Überschneidungspotenzial mit dynamischen Energiepreisen sowie zusätzliche Optimierung durch Heimenergiemanagementsysteme (HEMS). Eine Analyse von itemsnet.de[^itemsnet_zeitvariabel] zu den vorläufigen Preisblättern der 12 größten VNB (rund 45 % Marktanteil) für das Abrechnungsjahr 2026 stellt geringfügige Abweichungen zum Vorjahr fest: Die Tarifniveaus für den Hochtarif fallen 2026 insgesamt niedriger, im Quartalsvergleich sank die Hochtarif-Spanne von rund 10-17 ct/kWh (2025) auf rund 8-13 ct/kWh (2026), und nahezu alle VNB bieten die drei Tarifstufen inzwischen ganzjährig an (2025 nur ein VNB), während die gewählten Zeitfenster weiterhin stark uneinheitlich bleiben.[^itemsnet_zeitvariabel]
 

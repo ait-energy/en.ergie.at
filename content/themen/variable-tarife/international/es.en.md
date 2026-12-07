@@ -26,7 +26,7 @@ their original language. In case of doubt, the German version applies.
 
 The tarifa de acceso 2.0 TD is the regulated Spanish network tariff (peaje de acceso) for low-voltage connections with a contracted capacity of up to 15 kW and only sets the charge for grid use. It was created on 1 June 2021 by merging the previously existing access tariffs into a uniform structure and applies regardless of the chosen energy pricing model.[^ide_tarif_2_0_td]
 
-The 2.0 TD is divided into two different components, an energy charge and a power component, for each of which different time windows are defined. The network charge share of the energy charge is divided into three consumption time zones that are fixed all year round: Valle (valley), Llano (off-peak) and Punta (peak), which are shown in [Figure 11](#abb-11).
+The 2.0 TD is divided into two different components, an energy charge and a power component, for each of which different time windows are defined. The network charge share of the energy charge is divided into three consumption time zones that are fixed all year round: Valle (valley), Llano (shoulder) and Punta (peak), which are shown in [Figure 11](#abb-11).
 
 ![Figure 11 Overview of the time windows of the 2.0 TD tariff for the energy charge component](/images/variable-tarife/international/abb-11.png)
 
@@ -38,7 +38,7 @@ There are also two power charge time zones (Punta-Llano and Valle), which are sh
 
 | Power time zone | Period |
 |:---|:---|
-| Punta-Llano (peak & off-peak)<br>-\> higher power charges | Weekdays 08:00–24:00 |
+| Punta-Llano (peak & shoulder)<br>-\> higher power charges | Weekdays 08:00–24:00 |
 | Valle (valley)<br>-\> lower power charges | Weekdays 00:00–08:00 as well as weekends and public holidays |
 
 The state-regulated total electricity price model PVPC (see “[PVPC](#pvpc)”) adopts the 2.0 TD unchanged as its network charge component and adds it to the dynamic energy price and the system charges (cargos).

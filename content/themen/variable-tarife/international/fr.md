@@ -45,13 +45,13 @@ Seit dem 1. August 2024 wird die variable Bezugskomponente auf vier Zeitfenster 
 
 Vom lokalen Verteilernetzbetreiber werden entsprechend der dargestellten Aufteilung zwei Hoch und Niederfenster ausgewiesen, welche in der Tarifhöhe saisonal unterschiedlich sind, und deren Lage im Tagesverlauf seit der Reform der Schwachlastzeiten (schrittweise Umstellung von November 2025 bis Ende 2027) zwischen Sommer und Winter abweichen kann.[^cre_faq_hp_hc] Pro Tag gibt es 8 Niederstunden (wovon 5 in der Nacht liegen müssen) und 16 Hochstunden, welche auf Definition der französischen Regulierungsbehörde CRE in den in [Abbildung 12](#abb-12) dargestellten Zeiträumen verteilt werden können.
 
-![Abbildung 12 Übersicht über mögliche Zeitfenster für Niedrigtariffenster für Netzentgelte in Frankreich (übersetzt aus )](/images/variable-tarife/international/abb-12.png)
+![Abbildung 12 Übersicht über mögliche Zeitfenster für Niedrigtariffenster für Netzentgelte in Frankreich (übersetzt aus CRE)](/images/variable-tarife/international/abb-12.png)
 
 <span id="abb-12"></span>*Abbildung 12 Übersicht über mögliche Zeitfenster für Niedrigtariffenster für Netzentgelte in Frankreich (übersetzt aus [^cre_faq_hp_hc])*
 
 Die Höhe der Netzentgelte in den entsprechenden Zeiträumen wird zentral von der Regulierungsbehörde festgelegt. [Tabelle 6](#tab-6) zeigt die jeweiligen Preiskoeffizienten.
 
-<span id="tab-6"></span>*Tabelle 6 Übersicht der TURPE7-Koeffizienten je Tarifkundengruppel (FTA) (übersetzt und adaptiert aus[^fournisseurs_turpe] )*
+<span id="tab-6"></span>*Tabelle 6 Übersicht der TURPE7-Koeffizienten je Tarifkundengruppe (FTA) (übersetzt und adaptiert aus [^fournisseurs_turpe])*
 
 | FTA | Beschreibung | CSF (€/<br>kVA/a) | HPH<br>Hoch Winter<br>\[ct/kWh\] | HCH<br>Niedrig Winter<br>\[ct/kWh\] | HPB<br>Hoch Sommer<br>\[ct/kWh\] | HCB<br>Niedrig Sommer<br>\[ct/kWh\] |
 |----|----|:--:|:--:|:--:|:--:|:--:|
