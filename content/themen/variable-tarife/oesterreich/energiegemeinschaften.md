@@ -1,7 +1,7 @@
 ---
 title: "Energiegemeinschaften und interne Tarife"
 topics: []
-authors: [afischer]
+authors: [afischer, cmonsberger, bfina]
 showSummary: true
 weight: 4
 series: ["Variable Tarife – Österreich"]

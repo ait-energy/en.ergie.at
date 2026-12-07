@@ -3,7 +3,7 @@ title: "Internationale Beispiele variabler Netzentgelte"
 linkTitle: "Internationale Beispiele"
 summary: "Wie andere europäische Länder ihre Netzentgelte variabel gestalten – mit Fokus auf Haushalte."
 topics: []
-authors: [afischer]
+authors: [afischer, cmonsberger]
 showSummary: true
 showTableOfContents: false
 ---
