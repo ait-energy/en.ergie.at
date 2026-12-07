@@ -50,7 +50,7 @@
   }
 </style>
 
-<nav class="kapnav" id="{{ $id }}" aria-label="Kapitel">
+<nav class="kapnav" id="{{ $id }}" aria-label="{{ cond (eq .Page.Language.Lang "de") "Kapitel" "Chapters" }}">
   <ol>
     {{ range $i, $slug := $items }}
       {{ with site.GetPage (printf "%s/%s" $base (trim $slug " ")) }}
